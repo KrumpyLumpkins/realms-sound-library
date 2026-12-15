@@ -2,7 +2,7 @@ window.LIBRARY = {
  "commit": "103cd3a1e0b7a77f32ef2aa31046e5da72764bb8",
  "commitDate": "2026-12-12T22:22:49+11:00",
  "branch": "frontier-sound-design",
- "built": "2026-12-15T04:11:42.026Z",
+ "built": "2026-12-15T07:13:15.785Z",
  "files": 166,
  "shipped": 156,
  "tabs": [
@@ -3889,7 +3889,7 @@ window.LIBRARY = {
    "name": "Day ends",
    "group": "day",
    "reach": "frontier",
-   "when": "Frontier: the day's end begins (the veil closes over the map), for a player present for their Realm's rollover. Also when the season ends. On a live turn the summary starts inside it about 3 s in (sooner on Skip), and the dawn can overlap it when the summary is left within about 4 s. Removed in the overhaul (2026-12-14): Day Ended replaces it at a day's end, with Day's End playing in the 30 s before; at the season's end Season ends plays in Day Ended's place.",
+   "when": "Frontier: the day's end begins (the veil closes over the map), for a player present for their Realm's rollover. Also when the season ends. On a live turn the summary starts inside it about 3 s in (sooner on Skip), and the dawn can overlap it when the summary is left within about 4 s. Removed in the overhaul (2026-12-14): Day Ended replaces it at a day's end, with Day's End playing in the 29.1 s before; at the season's end Season ends plays in Day Ended's place.",
    "id": "day.ends",
    "category": "ui",
    "volume": 0.7,
@@ -7135,7 +7135,7 @@ window.LIBRARY = {
    "name": "Day's End",
    "group": "day",
    "reach": "new",
-   "when": "Starts 30 s before the day's end and ends exactly on it (the owner, 2026-12-12). A player who opens the game inside those 30 s hears it from that point, so it still ends on the day's end. Music and ambience fade out under it and are gone by the day's end (director's reading).",
+   "when": "Starts 29.1 s before the day's end, the length of its recording, and ends exactly on it (the owner, 2026-12-12 and 2026-12-15). A player who opens the game inside those seconds hears it from that point, so it still ends on the day's end. Music and ambience fade out over its last 3 s and are gone by the day's end.",
    "files": [],
    "approvedFiles": [
     {

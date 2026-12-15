@@ -1221,7 +1221,7 @@
       );
       const date = new Date(LIB.commitDate).toLocaleDateString("en-US", { year: "numeric", month: "short", day: "numeric" });
       const origin = LIB.inNext ? `eternum ${LIB.branch.replace("origin/", "")}` : `eternum's branch ${LIB.branch}, not merged into next yet,`;
-      $("source").textContent = `Frontier and the rest of the game as of ${origin} at ${LIB.commit.slice(0, 11)} (${date}): ${LIB.shipped} sounds in ${LIB.files} files. Where and when each sound plays is read from the game's code, not heard in the game.`;
+      $("source").textContent = `Frontier and the rest of the game as of ${origin} at ${LIB.commit.slice(0, 11)} (${date}): ${LIB.shipped} sounds in ${LIB.files} files. Where and when each sound plays is read from the game's code, not heard in the game. The owner, Krump, approved the sounds Frontier plays; a line marked "Owner" quotes them.`;
 
       const showLinked = () => {
         const linked = LIB.rows.find((row) => row.id === decodeURIComponent(location.hash.slice(1)));
